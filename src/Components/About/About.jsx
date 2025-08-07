@@ -26,7 +26,6 @@ const About = () => {
             <ReactTypingEffect
               text={[
                 'Fullstack Developer',
-                'Coder',
               ]}
               speed={100}
               eraseSpeed={50}
