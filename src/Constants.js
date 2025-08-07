@@ -33,11 +33,11 @@ import kietLogo from './assets/education_logo/kiet_logo.png';
 import springdaleLogo from './assets/education_logo/springdale_logo.jpg';
 
 // Project Section Logo's
-import grabitLogo from './assets/work_logo/grabitlogo.jpg';
-import educapediaLogo from './assets/work_logo/educapedia.jpg';
-import forcastnowLogo from './assets/work_logo/forcastnow.jpg';
-import loginlogo from './assets/work_logo/login.jpg';
-import burgerbiteLogo from './assets/work_logo/burgerbite.jpg';
+import grabitLogo from './assets/work_logo/grabitlogo.JPG';
+import educapediaLogo from './assets/work_logo/educapedia.JPG';
+import forcastnowLogo from './assets/work_logo/forcastnow.JPG';
+import loginlogo from './assets/work_logo/login.JPG';
+import burgerbiteLogo from './assets/work_logo/burgerbite.JPG';
 
 //Skills section
 
