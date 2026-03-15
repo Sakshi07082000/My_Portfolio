@@ -38,7 +38,7 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            Detail-oriented Software Engineer with more than 2 years of experience in Java, Spring Boot, React.js. Experienced in both backend development and frontend design, using Java and Spring Boot for server-side logic and React.js for building clean, user-friendly interfaces. Beside technical skills, I bring strong collaboration skills, working effectively both independently and within team—focused on building strong professional relationships and ensuring smooth coordination across roles to deliver quality results.
+            Detail-oriented Software Engineer with more than two years of experience in Java, Spring Boot, React.js. Experienced in both backend development and frontend design, using Java and Spring Boot for server-side logic and React.js for building clean, user-friendly interfaces. Beside technical skills, I bring strong collaboration skills, working effectively both independently and within team—focused on building strong professional relationships and ensuring smooth coordination across roles to deliver quality results.
           </p>
           {/* Resume Button */}
           {/* <a
